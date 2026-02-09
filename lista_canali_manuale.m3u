@@ -1,0 +1,11 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Sky_Sport_Calcio_2021.svg/1200px-Sky_Sport_Calcio_2021.svg.png" group-title="Sport Live",Sky Calcio
+#EXTVLCOPT:http-referrer=https://mediahosting.space
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+https://cc.screenify.shop:8080/stream/232/index.m3u8?token=T4Nz6WCt2Uwlqma4
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/DAZN_Logo.svg/1200px-DAZN_Logo.svg.png" group-title="Sport Live",DAZN 1
+#EXTVLCOPT:http-referrer=https://mediahosting.space
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+https://cc.screenify.shop:8080/stream/229/index.m3u8?token=T4Nz6WCt2Uwlqma4
